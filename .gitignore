@@ -1,0 +1,26 @@
+# Dependencies
+frontend/node_modules
+backend/node_modules
+
+# Build outputs
+frontend/dist
+backend/dist
+
+# Logs
+*.log
+
+# Environment files (sensitive)
+.env
+.env.local
+.env.*.local
+.env.*
+!.env.example
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+*.sw?
+*.suo
